@@ -49,6 +49,9 @@
 						<manifest>
 							<mainClass>com.cantanea.validator.App</mainClass>
 						</manifest>
+					<manifestEntries>
+						<Implementation-Version>${mustangproject.version}</Implementation-Version>
+					</manifestEntries>
 					</archive>
 				</configuration>
 				<executions>
